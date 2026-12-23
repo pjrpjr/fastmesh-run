@@ -206,7 +206,7 @@
     const to = 'ceo@fastmesh.dev';
     const memberSub = encodeURIComponent('首批体验官申请 · FastMesh 算力社区');
     const memberBody = encodeURIComponent('你好，我申请成为 FastMesh 算力社区首批体验官。\n\n称呼 / X 或 TG 账号：\n目前手里的账号/额度类型（Gemini / Claude / GCP / 其他）：\n每天可跑的用量规模：\n希望优先获得哪个平台的上号名额：\n收款方式（币安 UID / 欧易 UID / 钱包地址网络）：\n\n（请勿在邮件中发送密码、密钥或完整账号凭据）');
-    $('#mailMember').href = `mailto:${to}?subject=${memberSub}&body=${memberBody}`;
+    $('#mailMember').href = 'https://form.typeform.com/to/SVCPLCyP';
     const pSub = encodeURIComponent('平台合作申请 · FastMesh 算力社区');
     const pBody = encodeURIComponent('平台名称及工作台网址：\n支持模型及套餐档位：\n计价单位、单价与生效时间：\n结算周期（如 T+1）及统计时区：\n首批供号数量与对账导出方式：\n异常与风控停用复核渠道：\n\n（请勿附带密码、密钥或敏感信息）');
     $('#mailPartner').href = `mailto:${to}?subject=${pSub}&body=${pBody}`;
