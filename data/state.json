@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T07:20:40+08:00",
+ "generated_at": "2026-12-24T07:32:33+08:00",
  "day": "2026-12-24",
  "brand": {
   "name": "FastMesh 算力社区",
@@ -8,19 +8,19 @@
   "x": "https://x.com/peter51888206",
   "email": "ceo@fastmesh.dev"
  },
- "notice": "内测第 1 天：本站为公开行情基准与上游合作招募页；自助领号、账单与 T+1 结算将在上游直连就绪后开放。",
+ "notice": "内测第 1 天：公开行情基准 + 平台合作招募；量序云（AGY）代理后台已接通，下级成员账号可人工发放（首批 20 席）。全站自助领号与账单中心开发中。",
  "sources": [
   {
    "id": "xuegao",
    "name": "雪糕AI社区公开行情",
    "url": "https://run.xuegaogx.cc/",
-   "fetched_at": "2026-12-24T07:20:40+08:00"
+   "fetched_at": "2026-12-24T07:32:33+08:00"
   },
   {
    "id": "bluev",
    "name": "BlueV 跑付报价板",
    "url": "https://bluev.fun/paofu",
-   "fetched_at": "2026-12-24T07:20:40+08:00"
+   "fetched_at": "2026-12-24T07:32:33+08:00"
   }
  ],
  "stats": {
@@ -37,7 +37,7 @@
     "signal": {
      "level": "red",
      "label": "稳定有量",
-     "updatedAt": "2026-12-24T07:19:26.049026+08:00",
+     "updatedAt": "2026-12-24T07:31:28.973860+08:00",
      "stale": false
     }
    }
