@@ -1,0 +1,1153 @@
+{
+ "generated_at": "2026-12-24T07:07:28+08:00",
+ "day": "2026-12-24",
+ "brand": {
+  "name": "FastMesh 算力社区",
+  "tagline": "AI 算力行情与透明结算中心",
+  "domain": "run.fastmesh.dev",
+  "x": "https://x.com/peter51888206",
+  "email": "ceo@fastmesh.dev"
+ },
+ "notice": "内测第 1 天：本站为公开行情基准与上游合作招募页；自助领号、账单与 T+1 结算将在上游直连就绪后开放。",
+ "sources": [
+  {
+   "id": "xuegao",
+   "name": "雪糕AI社区公开行情",
+   "url": "https://run.xuegaogx.cc/",
+   "fetched_at": "2026-12-24T07:07:28+08:00"
+  },
+  {
+   "id": "bluev",
+   "name": "BlueV 跑付报价板",
+   "url": "https://bluev.fun/paofu",
+   "fetched_at": "2026-12-24T07:07:28+08:00"
+  }
+ ],
+ "stats": {
+  "platforms": 11,
+  "open_platforms": 6,
+  "public_stock": 1315,
+  "source_volume_usd": "1,313,255.92",
+  "source_members": 3172,
+  "source_accounts": 9864,
+  "through": "2026-12-23",
+  "monitor": {
+   "tmdapi": {
+    "id": "tmdapi",
+    "signal": {
+     "level": "red",
+     "label": "稳定有量",
+     "updatedAt": "2026-12-24T07:06:21.629376+08:00",
+     "stale": false
+    }
+   }
+  }
+ },
+ "platforms": [
+  {
+   "id": "lx",
+   "name": "量序",
+   "family": "Gemini",
+   "url": "https://gm.harmonysteem.com/#users",
+   "note": "量序老号池已停止新发号，仅保留老池对账结算，与量序云分别管理。",
+   "tiers": [
+    {
+     "id": "Ultra",
+     "name": "Ultra",
+     "price": 0,
+     "unit": "USD",
+     "prev": 0,
+     "trend": [
+      2.0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "chg7": -100.0
+    },
+    {
+     "id": "Pro",
+     "name": "Pro",
+     "price": 0,
+     "unit": "USD",
+     "prev": 0,
+     "trend": [
+      1.2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "chg7": -100.0
+    }
+   ],
+   "stock": 0,
+   "status": "stopped"
+  },
+  {
+   "id": "cloud",
+   "name": "量序云",
+   "family": "Gemini / Claude",
+   "url": "https://agy.bykey.ai/",
+   "note": "Gemini Ultra Lite 归 Ultra，Free / Plus 归 Pro；Claude Ultra 和 Max 同价；按发生日公开单价结算。",
+   "tiers": [
+    {
+     "id": "Ultra",
+     "name": "Ultra",
+     "price": 1.7,
+     "unit": "USD",
+     "prev": 1.7,
+     "trend": [
+      1.2,
+      1.2,
+      1.6,
+      1.6,
+      1.7,
+      1.7,
+      1.7
+     ],
+     "chg7": 41.67
+    },
+    {
+     "id": "Pro",
+     "name": "Pro",
+     "price": 0.9,
+     "unit": "USD",
+     "prev": 0.9,
+     "trend": [
+      0.5,
+      0.5,
+      0.9,
+      0.9,
+      0.9,
+      0.9,
+      0.9
+     ],
+     "chg7": 80.0
+    },
+    {
+     "id": "Claude Ultra/Max",
+     "name": "Claude Ultra/Max",
+     "price": 2.5,
+     "unit": "USD",
+     "prev": 2.5,
+     "trend": [
+      2.5,
+      2.5,
+      2.5,
+      2.5,
+      2.5,
+      2.5,
+      2.5
+     ],
+     "chg7": 0.0
+    },
+    {
+     "id": "Claude Pro",
+     "name": "Claude Pro",
+     "price": 2.1,
+     "unit": "USD",
+     "prev": 2.1,
+     "trend": [
+      2.1,
+      2.1,
+      2.1,
+      2.1,
+      2.1,
+      2.1,
+      2.1
+     ],
+     "chg7": 0.0
+    }
+   ],
+   "stock": 197,
+   "status": "open"
+  },
+  {
+   "id": "g1",
+   "name": "G1",
+   "family": "Gemini",
+   "url": "https://web.agentdata.vip/login",
+   "note": "按平台总积分统一计价；1 积分按 1 USD 计入展示口径，历史账单沿用发生日单价。",
+   "tiers": [
+    {
+     "id": "统一价",
+     "name": "统一价",
+     "price": 1.6,
+     "unit": "积分",
+     "prev": 1.8,
+     "trend": [
+      1.8,
+      1.8,
+      1.8,
+      1.8,
+      1.8,
+      1.8,
+      1.6
+     ],
+     "chg7": -11.11
+    }
+   ],
+   "stock": 546,
+   "status": "open"
+  },
+  {
+   "id": "mt",
+   "name": "sub-club",
+   "family": "Gemini",
+   "url": "",
+   "note": "因上游合作变更已停用：2026-12-17 起报价归零、停止上号，仅 12-16 及以前用量有效。",
+   "tiers": [
+    {
+     "id": "xgmt补贴",
+     "name": "xgmt补贴",
+     "price": 0,
+     "unit": "USD",
+     "prev": 0,
+     "trend": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "chg7": null
+    },
+    {
+     "id": "xuegaozs",
+     "name": "xuegaozs",
+     "price": 0,
+     "unit": "USD",
+     "prev": 0,
+     "trend": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "chg7": null
+    }
+   ],
+   "stock": 0,
+   "status": "stopped"
+  },
+  {
+   "id": "p119",
+   "name": "119",
+   "family": "Gemini",
+   "url": "https://119.29.194.239/accounts",
+   "note": "按美元统一价计价，每个 Telegram 账号限领一个专属子账号。",
+   "tiers": [
+    {
+     "id": "统一价",
+     "name": "统一价",
+     "price": 2.0,
+     "unit": "USD",
+     "prev": 2.0,
+     "trend": [
+      2.2,
+      2.2,
+      2.2,
+      2.2,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "chg7": -9.09
+    }
+   ],
+   "stock": 181,
+   "status": "open"
+  },
+  {
+   "id": "quikwin",
+   "name": "快赢",
+   "family": "Gemini",
+   "url": "https://quikwin.ai/ccmax/",
+   "note": "CCMax 专场，每个 Telegram 账号限领一个专属子账号，库存随上游补货更新。",
+   "tiers": [
+    {
+     "id": "统一价",
+     "name": "统一价",
+     "price": 1.9,
+     "unit": "USD",
+     "prev": 1.9,
+     "trend": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      1.9,
+      1.9,
+      1.9
+     ],
+     "chg7": -5.0
+    }
+   ],
+   "stock": 0,
+   "status": "paused"
+  },
+  {
+   "id": "ccgateway",
+   "name": "Supper",
+   "family": "Claude",
+   "url": "https://supper.ccgateways.com/",
+   "note": "Opus 和 Fable 同价，其余模型按另一档；账号密码登录点右上角「管理员登录」。",
+   "tiers": [
+    {
+     "id": "Opus/Fable",
+     "name": "Opus/Fable",
+     "price": 4.2,
+     "unit": "USD",
+     "prev": 4.2,
+     "trend": [
+      4.2,
+      4.2,
+      4.2,
+      4.2,
+      4.2,
+      4.2,
+      4.2
+     ],
+     "chg7": 0.0
+    },
+    {
+     "id": "其他模型",
+     "name": "其他模型",
+     "price": 2.3,
+     "unit": "USD",
+     "prev": 2.3,
+     "trend": [
+      2.3,
+      2.3,
+      2.3,
+      2.3,
+      2.3,
+      2.3,
+      2.3
+     ],
+     "chg7": 0.0
+    }
+   ],
+   "stock": 160,
+   "status": "open"
+  },
+  {
+   "id": "richguyone",
+   "name": "richguyone",
+   "family": "GCP300",
+   "url": "https://richguyone.com/",
+   "note": "GCP300，按当日人民币单价计费（¥1.675/USD 时 100 美元用量 = ¥167.50）；不要上升级账号。",
+   "tiers": [
+    {
+     "id": "统一价",
+     "name": "统一价",
+     "price": 1.675,
+     "unit": "USD",
+     "prev": 1.675,
+     "trend": [
+      1.675,
+      1.675,
+      1.675,
+      1.675,
+      1.675,
+      1.675,
+      1.675
+     ],
+     "chg7": 0.0
+    }
+   ],
+   "stock": 0,
+   "status": "empty"
+  },
+  {
+   "id": "procvora",
+   "name": "Procvora",
+   "family": "Gemini",
+   "url": "https://procvora.com/",
+   "note": "仅限跑 Gemini，严禁 GPT / 其他模型；跑其他模型一律不计价、不结算。",
+   "tiers": [
+    {
+     "id": "统一价",
+     "name": "统一价",
+     "price": 1.5,
+     "unit": "USD",
+     "prev": 1.5,
+     "trend": [
+      null,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5
+     ],
+     "chg7": 0.0
+    }
+   ],
+   "stock": 0,
+   "status": "empty"
+  },
+  {
+   "id": "never",
+   "name": "Never",
+   "family": "Gemini",
+   "url": "https://apihub.nicoai.store/",
+   "note": "Gemini 分 Ultra 和 Pro 两档，按用量发生日 Never 报价结算。",
+   "tiers": [
+    {
+     "id": "Ultra",
+     "name": "Ultra",
+     "price": 1.7,
+     "unit": "USD",
+     "prev": 1.7,
+     "trend": [
+      null,
+      null,
+      null,
+      1.6,
+      1.7,
+      1.7,
+      1.7
+     ],
+     "chg7": 6.25
+    },
+    {
+     "id": "Pro",
+     "name": "Pro",
+     "price": 0.9,
+     "unit": "USD",
+     "prev": 0.9,
+     "trend": [
+      null,
+      null,
+      null,
+      0.9,
+      0.9,
+      0.9,
+      0.9
+     ],
+     "chg7": 0.0
+    }
+   ],
+   "stock": 78,
+   "status": "open"
+  },
+  {
+   "id": "tmdapi",
+   "name": "tmdapi",
+   "family": "Claude",
+   "url": "https://tmdapi.com/vendor-portal/",
+   "note": "仅限 Max / Ultra；工作台左上角亮绿灯（爆量缺号）才可上号；Fable 单独计价。",
+   "tiers": [
+    {
+     "id": "Fable",
+     "name": "Fable",
+     "price": 4.4,
+     "unit": "USD",
+     "prev": 4.4,
+     "trend": [
+      null,
+      null,
+      null,
+      null,
+      4.4,
+      4.4,
+      4.4
+     ],
+     "chg7": 0.0
+    },
+    {
+     "id": "非 Fable",
+     "name": "非 Fable",
+     "price": 3.9,
+     "unit": "USD",
+     "prev": 3.9,
+     "trend": [
+      null,
+      null,
+      null,
+      null,
+      3.9,
+      3.9,
+      3.9
+     ],
+     "chg7": 0.0
+    }
+   ],
+   "stock": 153,
+   "status": "open"
+  }
+ ],
+ "events": [
+  {
+   "platform": "tmdapi",
+   "tier": "Fable",
+   "price": 4.4,
+   "prev": null,
+   "at": 1797883735356,
+   "title": "tmdapi · Fable  ¥4.40"
+  },
+  {
+   "platform": "tmdapi",
+   "tier": "非 Fable",
+   "price": 3.9,
+   "prev": null,
+   "at": 1797883735356,
+   "title": "tmdapi · 非 Fable  ¥3.90"
+  },
+  {
+   "platform": "never",
+   "tier": "Ultra",
+   "price": 1.6,
+   "prev": null,
+   "at": 1797857087063,
+   "title": "Never · Ultra  ¥1.60"
+  },
+  {
+   "platform": "never",
+   "tier": "Pro",
+   "price": 0.9,
+   "prev": null,
+   "at": 1797857087063,
+   "title": "Never · Pro  ¥0.90"
+  },
+  {
+   "platform": "cloud",
+   "tier": "Ultra",
+   "price": 1.6,
+   "prev": 1.2,
+   "at": 1797744600000,
+   "title": "量序云 Gemini｜13:30 后新提交 Ultra 每美元加 0.40 元"
+  },
+  {
+   "platform": "cloud",
+   "tier": "Pro",
+   "price": 0.9,
+   "prev": 0.5,
+   "at": 1797744600000,
+   "title": "量序云 Gemini｜13:30 后新提交 Pro 每美元加 0.40 元"
+  },
+  {
+   "platform": "procvora",
+   "tier": "统一价",
+   "price": 1.5,
+   "prev": null,
+   "at": 1797668769266,
+   "title": "Procvora · 统一价  ¥1.50"
+  },
+  {
+   "platform": "richguyone",
+   "tier": "统一价",
+   "price": 1.675,
+   "prev": null,
+   "at": 1797585101075,
+   "title": "richguyone · GCP300  ¥1.675"
+  },
+  {
+   "platform": "ccgateway",
+   "tier": "Opus/Fable",
+   "price": 4.2,
+   "prev": null,
+   "at": 1797516811986,
+   "title": "Supper · Opus/Fable  ¥4.20"
+  },
+  {
+   "platform": "ccgateway",
+   "tier": "其他模型",
+   "price": 2.3,
+   "prev": null,
+   "at": 1797516811986,
+   "title": "Supper · 其他模型  ¥2.30"
+  },
+  {
+   "platform": "cloud",
+   "tier": "Claude Ultra/Max",
+   "price": 2.5,
+   "prev": null,
+   "at": 1797456390708,
+   "title": "量序云 · Claude Ultra/Max  ¥2.50"
+  },
+  {
+   "platform": "cloud",
+   "tier": "Claude Pro",
+   "price": 2.1,
+   "prev": null,
+   "at": 1797456390708,
+   "title": "量序云 · Claude Pro  ¥2.10"
+  },
+  {
+   "platform": "mt",
+   "tier": "xgmt补贴",
+   "price": 0,
+   "prev": 1.9,
+   "at": 1797442883505,
+   "title": "sub-club · xgmt补贴  ¥1.90 → ¥0.00"
+  },
+  {
+   "platform": "mt",
+   "tier": "xuegaozs",
+   "price": 0,
+   "prev": 1.8,
+   "at": 1797442883505,
+   "title": "sub-club · xuegaozs  ¥1.80 → ¥0.00"
+  },
+  {
+   "platform": "g1",
+   "tier": "统一价",
+   "price": 1.8,
+   "prev": 2.1,
+   "at": 1797436800000,
+   "title": "G1 · 统一价  ¥2.10 → ¥1.80"
+  },
+  {
+   "platform": "mt",
+   "tier": "xgmt补贴",
+   "price": 1.9,
+   "prev": 2.1,
+   "at": 1797418800000,
+   "title": "sub-club 调价｜19:00 起新上号补贴 1.9 元"
+  },
+  {
+   "platform": "mt",
+   "tier": "xgmt补贴",
+   "price": 2.1,
+   "prev": 2.2,
+   "at": 1797408546745,
+   "title": "sub-club · xgmt补贴  ¥2.20 → ¥2.10"
+  },
+  {
+   "platform": "mt",
+   "tier": "xuegaozs",
+   "price": 1.8,
+   "prev": 2.2,
+   "at": 1797408546745,
+   "title": "sub-club · xuegaozs  ¥2.20 → ¥1.80"
+  },
+  {
+   "platform": "lx",
+   "tier": "Ultra",
+   "price": 2.0,
+   "prev": 2.3,
+   "at": 1797374274809,
+   "title": "量序 · Ultra  ¥2.30 → ¥2.00"
+  },
+  {
+   "platform": "lx",
+   "tier": "Pro",
+   "price": 1.2,
+   "prev": 1.5,
+   "at": 1797374274809,
+   "title": "量序 · Pro  ¥1.50 → ¥1.20"
+  },
+  {
+   "platform": "cloud",
+   "tier": "Ultra",
+   "price": 2.0,
+   "prev": 2.3,
+   "at": 1797374274809,
+   "title": "量序云 · Ultra  ¥2.30 → ¥2.00"
+  },
+  {
+   "platform": "cloud",
+   "tier": "Pro",
+   "price": 1.2,
+   "prev": 1.5,
+   "at": 1797374274809,
+   "title": "量序云 · Pro  ¥1.50 → ¥1.20"
+  },
+  {
+   "platform": "g1",
+   "tier": "统一价",
+   "price": 2.1,
+   "prev": 2,
+   "at": 1797374274809,
+   "title": "G1 · 统一价  ¥2.00 → ¥2.10"
+  }
+ ],
+ "cross": [
+  {
+   "source": "bluev",
+   "platform": "G1",
+   "brand": "Gemini",
+   "date": "2026-12-23",
+   "price": "¥1.6/USD",
+   "note": "¥1.8→¥1.6",
+   "models": {
+    "gp": 1.6,
+    "gu": 1.6
+   }
+  },
+  {
+   "source": "bluev",
+   "platform": "G1",
+   "brand": "Gemini",
+   "date": "2026-12-20",
+   "price": "¥1.8/USD",
+   "note": "¥2→¥1.8",
+   "models": {
+    "gp": 1.8,
+    "gu": 1.8
+   }
+  },
+  {
+   "source": "bluev",
+   "platform": "G1",
+   "brand": "Gemini",
+   "date": "2026-12-20 前",
+   "price": "¥2/USD",
+   "note": "此前价格（具体调价日期未记录）",
+   "models": {
+    "gp": 2,
+    "gu": 2
+   }
+  },
+  {
+   "source": "bluev",
+   "platform": "LK999",
+   "brand": "ChatGPT",
+   "date": "",
+   "price": "后台查看",
+   "note": "",
+   "models": {}
+  },
+  {
+   "source": "bluev",
+   "platform": "LK999",
+   "brand": "Claude",
+   "date": "",
+   "price": "后台查看",
+   "note": "",
+   "models": {}
+  },
+  {
+   "source": "bluev",
+   "platform": "LK999",
+   "brand": "Gemini",
+   "date": "",
+   "price": "后台查看",
+   "note": "",
+   "models": {}
+  },
+  {
+   "source": "bluev",
+   "platform": "量序云",
+   "brand": "Claude",
+   "date": "",
+   "price": "Ultra/5x/Team ¥2.6/USD / Pro ¥2.2/USD",
+   "note": "",
+   "models": {
+    "cp": 2.2,
+    "cu": 2.6
+   }
+  },
+  {
+   "source": "bluev",
+   "platform": "量序云",
+   "brand": "Gemini",
+   "date": "2026-12-20",
+   "price": "Ultra ¥1.6/USD / Pro ¥1/USD",
+   "note": "Ultra 1.2→1.6，Pro 0.5→1",
+   "models": {
+    "gp": 1,
+    "gu": 1.6
+   }
+  },
+  {
+   "source": "bluev",
+   "platform": "量序云",
+   "brand": "Gemini",
+   "date": "2026-12-20 前",
+   "price": "Ultra ¥1.2/USD / Pro ¥0.5/USD",
+   "note": "此前价格（具体调价日期未记录）",
+   "models": {
+    "gp": 0.5,
+    "gu": 1.2
+   }
+  }
+ ],
+ "settlement": {
+  "cycle": "T+1 · 次日 15:00–17:00（北京时间）",
+  "fx": "1 USD = ¥6.70",
+  "payouts": "USDT · 币安 UID / 欧易 OKX UID / 钱包地址（BSC BEP20 或 TRON TRC20）",
+  "min_amount": "无最低结算额",
+  "price_rule": "按用量发生日的人民币单价结算，调价不追溯"
+ },
+ "history": [
+  {
+   "date": "2026-12-24",
+   "rates": {
+    "lx": {
+     "Ultra": 0,
+     "Pro": 0
+    },
+    "cloud": {
+     "Ultra": 1.7,
+     "Pro": 0.9,
+     "Claude Ultra/Max": 2.5,
+     "Claude Pro": 2.1
+    },
+    "g1": {
+     "统一价": 1.6
+    },
+    "mt": {
+     "xgmt补贴": 0,
+     "xuegaozs": 0
+    },
+    "p119": {
+     "统一价": 2.0
+    },
+    "quikwin": {
+     "统一价": 1.9
+    },
+    "ccgateway": {
+     "Opus/Fable": 4.2,
+     "其他模型": 2.3
+    },
+    "richguyone": {
+     "统一价": 1.675
+    },
+    "procvora": {
+     "统一价": 1.5
+    },
+    "never": {
+     "Ultra": 1.7,
+     "Pro": 0.9
+    },
+    "tmdapi": {
+     "Fable": 4.4,
+     "非 Fable": 3.9
+    }
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "rates": {
+    "lx": {
+     "Ultra": 0,
+     "Pro": 0
+    },
+    "cloud": {
+     "Ultra": 1.7,
+     "Pro": 0.9,
+     "Claude Ultra/Max": 2.5,
+     "Claude Pro": 2.1
+    },
+    "g1": {
+     "统一价": 1.8
+    },
+    "mt": {
+     "xgmt补贴": 0,
+     "xuegaozs": 0
+    },
+    "p119": {
+     "统一价": 2.0
+    },
+    "quikwin": {
+     "统一价": 1.9
+    },
+    "ccgateway": {
+     "Opus/Fable": 4.2,
+     "其他模型": 2.3
+    },
+    "richguyone": {
+     "统一价": 1.675
+    },
+    "procvora": {
+     "统一价": 1.5
+    },
+    "never": {
+     "Ultra": 1.7,
+     "Pro": 0.9
+    },
+    "tmdapi": {
+     "Fable": 4.4,
+     "非 Fable": 3.9
+    }
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "rates": {
+    "lx": {
+     "Ultra": 0,
+     "Pro": 0
+    },
+    "cloud": {
+     "Ultra": 1.7,
+     "Pro": 0.9,
+     "Claude Ultra/Max": 2.5,
+     "Claude Pro": 2.1
+    },
+    "g1": {
+     "统一价": 1.8
+    },
+    "mt": {
+     "xgmt补贴": 0,
+     "xuegaozs": 0
+    },
+    "p119": {
+     "统一价": 2.0
+    },
+    "quikwin": {
+     "统一价": 1.9
+    },
+    "ccgateway": {
+     "Opus/Fable": 4.2,
+     "其他模型": 2.3
+    },
+    "richguyone": {
+     "统一价": 1.675
+    },
+    "procvora": {
+     "统一价": 1.5
+    },
+    "never": {
+     "Ultra": 1.7,
+     "Pro": 0.9
+    },
+    "tmdapi": {
+     "Fable": 4.4,
+     "非 Fable": 3.9
+    }
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "rates": {
+    "lx": {
+     "Ultra": 0,
+     "Pro": 0
+    },
+    "cloud": {
+     "Ultra": 1.6,
+     "Pro": 0.9,
+     "Claude Ultra/Max": 2.5,
+     "Claude Pro": 2.1
+    },
+    "g1": {
+     "统一价": 1.8
+    },
+    "mt": {
+     "xgmt补贴": 0,
+     "xuegaozs": 0
+    },
+    "p119": {
+     "统一价": 2.2
+    },
+    "quikwin": {
+     "统一价": 2.0
+    },
+    "ccgateway": {
+     "Opus/Fable": 4.2,
+     "其他模型": 2.3
+    },
+    "richguyone": {
+     "统一价": 1.675
+    },
+    "procvora": {
+     "统一价": 1.5
+    },
+    "never": {
+     "Ultra": 1.6,
+     "Pro": 0.9
+    }
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "rates": {
+    "lx": {
+     "Ultra": 0,
+     "Pro": 0
+    },
+    "cloud": {
+     "Ultra": 1.6,
+     "Pro": 0.9,
+     "Claude Ultra/Max": 2.5,
+     "Claude Pro": 2.1
+    },
+    "g1": {
+     "统一价": 1.8
+    },
+    "mt": {
+     "xgmt补贴": 0,
+     "xuegaozs": 0
+    },
+    "p119": {
+     "统一价": 2.2
+    },
+    "quikwin": {
+     "统一价": 2.0
+    },
+    "ccgateway": {
+     "Opus/Fable": 4.2,
+     "其他模型": 2.3
+    },
+    "richguyone": {
+     "统一价": 1.675
+    },
+    "procvora": {
+     "统一价": 1.5
+    }
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "rates": {
+    "lx": {
+     "Ultra": 0,
+     "Pro": 0
+    },
+    "cloud": {
+     "Ultra": 1.2,
+     "Pro": 0.5,
+     "Claude Ultra/Max": 2.5,
+     "Claude Pro": 2.1
+    },
+    "g1": {
+     "统一价": 1.8
+    },
+    "mt": {
+     "xgmt补贴": 0,
+     "xuegaozs": 0
+    },
+    "p119": {
+     "统一价": 2.2
+    },
+    "quikwin": {
+     "统一价": 2.0
+    },
+    "ccgateway": {
+     "Opus/Fable": 4.2,
+     "其他模型": 2.3
+    },
+    "richguyone": {
+     "统一价": 1.675
+    },
+    "procvora": {
+     "统一价": 1.5
+    }
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "rates": {
+    "lx": {
+     "Ultra": 2.0,
+     "Pro": 1.2
+    },
+    "cloud": {
+     "Ultra": 1.2,
+     "Pro": 0.5,
+     "Claude Ultra/Max": 2.5,
+     "Claude Pro": 2.1
+    },
+    "g1": {
+     "统一价": 1.8
+    },
+    "mt": {
+     "xgmt补贴": 0,
+     "xuegaozs": 0
+    },
+    "p119": {
+     "统一价": 2.2
+    },
+    "quikwin": {
+     "统一价": 2.0
+    },
+    "ccgateway": {
+     "Opus/Fable": 4.2,
+     "其他模型": 2.3
+    },
+    "richguyone": {
+     "统一价": 1.675
+    }
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "rates": {
+    "lx": {
+     "Ultra": 2.0,
+     "Pro": 1.2
+    },
+    "cloud": {
+     "Ultra": 2.0,
+     "Pro": 1.2,
+     "Claude Ultra/Max": 2.5,
+     "Claude Pro": 2.1
+    },
+    "g1": {
+     "统一价": 1.8
+    },
+    "mt": {
+     "xgmt补贴": 0,
+     "xuegaozs": 0
+    },
+    "p119": {
+     "统一价": 2.2
+    },
+    "quikwin": {
+     "统一价": 2.0
+    },
+    "ccgateway": {
+     "Opus/Fable": 4.2,
+     "其他模型": 2.3
+    }
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "rates": {
+    "lx": {
+     "Ultra": 2.0,
+     "Pro": 1.2
+    },
+    "cloud": {
+     "Ultra": 2.0,
+     "Pro": 1.2
+    },
+    "g1": {
+     "统一价": 2.1
+    },
+    "mt": {
+     "xgmt补贴": 1.9,
+     "xuegaozs": 1.8
+    },
+    "p119": {
+     "统一价": 2.2
+    }
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "rates": {
+    "lx": {
+     "Ultra": 2.3,
+     "Pro": 1.5
+    },
+    "cloud": {
+     "Ultra": 2.3,
+     "Pro": 1.5
+    },
+    "g1": {
+     "统一价": 2.0
+    },
+    "mt": {
+     "xgmt补贴": 2.2
+    }
+   }
+  }
+ ]
+}

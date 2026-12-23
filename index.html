@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b63f6">
+<meta name="description" content="FastMesh 算力社区：AI 算力公开行情基准、调价记录、回本测算与透明结算中心。每日更新各跑付平台回收价、库存与规则。">
+<meta property="og:title" content="FastMesh 算力社区 · AI 算力行情与透明结算中心">
+<meta property="og:description" content="每日公开跑付回收价、库存与调价记录；回本测算、RT 工具、平台合作。">
+<meta property="og:type" content="website">
+<title>FastMesh 算力社区 · AI 算力行情与透明结算中心</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b63f6'/%3E%3Cpath d='M36 10 16 36h13l-3 18 22-28H35z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar" id="topbar">
+  <div class="wrap nav-row">
+    <a class="brand" href="#home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" width="34" height="34"><rect width="64" height="64" rx="16" fill="url(#g1)"/><path d="M36 10 16 36h13l-3 18 22-28H35z" fill="#fff"/><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b63f6"/><stop offset="1" stop-color="#08a6c9"/></linearGradient></defs></svg></span>
+      <span class="brand-text"><b>FastMesh</b><small>算力社区</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#market">今日行情</a>
+      <a href="#history">价格记录</a>
+      <a href="#tools">工具箱</a>
+      <a href="#partner">平台合作</a>
+      <a href="#rules">结算规则</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="ghost" href="https://x.com/peter51888206" target="_blank" rel="noopener" aria-label="X 主页">𝕏</a>
+      <a class="btn small primary" href="#join">首批登记</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="kicker"><span class="dot"></span> FASTMESH · AI 算力行情基准 · 内测第 1 天</div>
+          <h1>AI 算力行情<br>与透明结算中心</h1>
+          <p class="lead">把各家跑付平台的回收价、库存与调价记录摊开在桌面上。<br>按模型档位测算回本，明明白白跑量。</p>
+          <div class="hero-actions">
+            <a class="btn primary lg" href="#market">查看今日行情</a>
+            <a class="btn lg" href="#join">成为首批体验官 / 上游合作</a>
+          </div>
+          <p class="hero-meta" id="heroMeta">正在读取行情…</p>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <div class="hc-head"><span>今日参考价</span><span class="live"><i></i>LIVE</span></div>
+          <div class="hc-rows" id="heroRows"></div>
+          <div class="hc-foot">报价 = 每 1 USD 面值用量的回收价（人民币）；不同平台是不同商品，不能直接横向比较。</div>
+        </div>
+      </div>
+      <div class="stat-strip" id="statStrip">
+        <div class="stat"><span>收录平台</span><b id="sPlatforms">—</b><small>Gemini / Claude / GCP300</small></div>
+        <div class="stat"><span>今日开放上号</span><b id="sOpen">—</b><small>有库存且未暂停</small></div>
+        <div class="stat"><span>公开可领库存</span><b id="sStock">—</b><small id="sStockNote">来自公开行情源</small></div>
+        <div class="stat"><span>行情来源</span><b id="sSources">—</b><small>每日更新 · 原始快照留存</small></div>
+      </div>
+      <div class="ticker" id="ticker" aria-label="最新调价"><span class="ticker-label">调价动态</span><div class="ticker-track" id="tickerTrack"></div></div>
+    </div>
+  </section>
+
+  <!-- MARKET -->
+  <section class="section" id="market">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">MARKET BOARD</div>
+          <h2>今日行情</h2>
+          <p class="sub">单位：元 / USD（G1 为元 / 积分，1 积分按 1 USD 展示口径）。更新于 <span id="updatedAt">—</span>（北京时间）</p>
+        </div>
+        <div class="filters">
+          <div class="seg" id="familyTabs" role="tablist" aria-label="模型分类">
+            <button class="active" data-family="all" role="tab">全部</button>
+            <button data-family="Gemini" role="tab">Gemini</button>
+            <button data-family="Claude" role="tab">Claude</button>
+            <button data-family="GCP300" role="tab">GCP300</button>
+          </div>
+          <input id="search" class="search" type="search" placeholder="搜平台或档位" aria-label="搜索平台或档位">
+        </div>
+      </div>
+      <div class="board-card">
+        <div class="board-head">
+          <span>平台</span><span>档位</span><span class="num">当前报价</span><span class="num">较昨日</span><span>近 7 日走势</span><span>状态 / 公开库存</span>
+        </div>
+        <div id="marketRows"><div class="loading">正在读取行情…</div></div>
+      </div>
+      <p class="fineprint" id="marketNote"></p>
+    </div>
+  </section>
+
+  <!-- HISTORY -->
+  <section class="section alt" id="history">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">PRICE LOG</div>
+          <h2>价格记录</h2>
+          <p class="sub">调价按“用量发生日”生效，历史账单不追溯。以下为公开行情源记录。</p>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="card">
+          <div class="card-head"><h3>最新调价动态</h3><span class="pill" id="eventCount">—</span></div>
+          <div id="eventList" class="event-list"><div class="loading">读取中…</div></div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>近 7 日价格矩阵</h3><span class="pill">元 / USD</span></div>
+          <div class="table-scroll"><table class="matrix" id="matrixTable"></table></div>
+          <div class="card-note">只展示各平台主档位（Ultra / 统一价 / Opus-Fable）。空白 = 当日无公开报价，不拿昨日价补。</div>
+        </div>
+      </div>
+
+      <div class="cross-card card">
+        <div class="card-head"><h3>第三方源对照 · BlueV 跑付报价板</h3><span class="pill">交叉校验</span></div>
+        <div class="table-scroll"><table class="matrix" id="crossTable"></table></div>
+        <div class="card-note">同一平台在不同源站可能因口径（保量 / 不保量、T 档、结算周期）出现不同报价。下单前先问清条件。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section class="section" id="tools">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">TOOLBOX</div>
+          <h2>工具箱</h2>
+          <p class="sub">回本测算 · 邮箱----RT 本机转换 · RT 提取指引。全部在浏览器本地计算，不上传任何内容。</p>
+        </div>
+      </div>
+      <div class="tools-grid">
+        <div class="card calc-card">
+          <div class="card-head"><h3>回本测算器</h3><span class="pill green">本地计算</span></div>
+          <div class="calc-form">
+            <label>模型档位（可选）
+              <select id="calcGroup"><option value="">自定义 · 元/USD</option></select>
+            </label>
+            <label>单价（元 / 单位）
+              <input id="calcPrice" type="number" inputmode="decimal" step="0.0001" min="0" placeholder="例如 1.70">
+            </label>
+            <div class="calc-2">
+              <label>整组成本（元）<input id="costSum" type="number" inputmode="decimal" step="0.01" min="0" value="300"></label>
+              <label>参与账号数<input id="count" type="number" inputmode="numeric" step="1" min="1" value="5"></label>
+            </div>
+            <div class="calc-2">
+              <label>额外成本（元）<input id="extra" type="number" inputmode="decimal" step="0.01" min="0" value="0"></label>
+              <label>整组用量（USD）<input id="calcUsage" type="number" inputmode="decimal" step="0.0001" min="0" value="300"></label>
+            </div>
+          </div>
+          <div class="calc-out" id="calcOut" aria-live="polite"></div>
+          <p class="fineprint">公式：单号分摊成本 =（整组成本 + 额外成本）÷ 账号数；整组回本量 = 总成本 ÷ 单价（向上取 4 位小数）；净收益 = 用量 × 单价 − 总成本。</p>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h3>邮箱----RT 批量转换</h3><span class="pill green">纯本地</span></div>
+          <p class="tool-desc">把从 Google 授权得到的「邮箱 + Refresh Token」整理成 <code>邮箱----RT</code> 一行一条。支持 <code>----</code>、<code>|</code>、逗号、Tab、空格分隔；不联网、不保存。</p>
+          <textarea id="rtInput" class="textarea" rows="7" spellcheck="false" placeholder="粘贴内容，例如：&#10;code09@fastmesh.dev----1//0gxxxx...&#10;或 123456789012-abc.apps.googleusercontent.com 的授权结果"></textarea>
+          <div class="tool-actions">
+            <button class="btn primary small" id="rtConvert">转换</button>
+            <button class="btn small" id="rtCopy">复制结果</button>
+            <button class="btn small ghosty" id="rtClear">清空</button>
+            <span class="tool-status" id="rtStatus"></span>
+          </div>
+          <textarea id="rtOutput" class="textarea mono" rows="5" readonly placeholder="转换结果会显示在这里"></textarea>
+          <details class="rt-guide">
+            <summary>怎么提取 Refresh Token？（3 分钟）</summary>
+            <ol>
+              <li>在已登录目标 Google 账号的浏览器里打开 Google Cloud Console，创建 OAuth 客户端（类型：桌面应用 / IDE 默认）。</li>
+              <li>用该客户端的授权链接授权 <code>https://www.googleapis.com/auth/cloud-platform</code>，回调到 <code>http://localhost:8045/auth/callback</code>（或复制授权码）。</li>
+              <li>用授权码换取 token，拿到 <code>refresh_token</code>，连同邮箱一起放进上面的转换器。</li>
+              <li>只处理你本人有权使用的账号；授权码与 RT 等同密码，别发给任何人，也别粘进陌生网页。</li>
+            </ol>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNER -->
+  <section class="section alt" id="partner">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">PARTNERSHIP</div>
+          <h2>平台方入驻通道</h2>
+          <p class="sub">我们按平台汇总成员用量，统一与平台方按日对账，按实际用量给成员结算。欢迎长期稳定、出账清晰的上游平台接入上榜。</p>
+        </div>
+      </div>
+      <div class="steps">
+        <article class="step"><span>STEP 01</span><h3>报价与生效口径</h3><p>列明支持模型、套餐分档、计量单位及单价；如使用积分计价，需明确换算规则与调价提前告知机制。</p></article>
+        <article class="step"><span>STEP 02</span><h3>出账与日结对账</h3><p>提供脱敏逐日账单导出或对账格式，注明统计时区（推荐北京时间）、T+1 出账时间及更正补录流程。</p></article>
+        <article class="step"><span>STEP 03</span><h3>放量上线与异常处理</h3><p>少量号测试并发稳定后，开放自助领号与首页行情展示；并提前约定暂停接入与争议复核时限。</p></article>
+      </div>
+      <div class="two-col partner-grid">
+        <div class="card">
+          <div class="card-head"><h3>合作信息模板</h3><span class="pill">一键复制</span></div>
+          <pre class="template" id="partnerTpl">平台名称及工作台网址：
+支持模型及套餐档位：
+计价单位、单价与生效时间：
+结算周期（如 T+1）及统计时区：
+首批供号数量与对账导出方式：
+异常与风控停用复核渠道：</pre>
+          <div class="tool-actions">
+            <button class="btn primary small" id="tplCopy">复制合作模板</button>
+            <a class="btn small" id="mailPartner" href="#">发邮件给 FastMesh</a>
+            <a class="btn small" href="https://x.com/peter51888206" target="_blank" rel="noopener">X 私信 @peter51888206</a>
+          </div>
+          <p class="fineprint">请勿在首次沟通中附带密码、密钥或完整账号凭据。我们用 30–50 个号小批试跑后再放量。</p>
+        </div>
+        <div class="card why">
+          <div class="card-head"><h3>我们会怎么对接</h3></div>
+          <ul class="ticks">
+            <li><b>公开行情上榜</b>：报价、档位、规则、库存每天更新，来源标注清楚。</li>
+            <li><b>按日对账</b>：免费提供逐日用量 CSV 导入模板，按账号/档位/日期三方核对。</li>
+            <li><b>按量结算</b>：与平台 T+1 对齐；上游中止当天即下架并把报价归零，不拖累成员。</li>
+            <li><b>首批只做 2–3 家</b>：先各 30–50 个号跑稳，再开放自助领号。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RULES -->
+  <section class="section" id="rules">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">RULES</div>
+          <h2>透明结算规则</h2>
+          <p class="sub">内测阶段规则如下；自助领号开放后按本页口径执行。</p>
+        </div>
+      </div>
+      <div class="rules-strip">
+        <div class="rule"><span>结算周期</span><b id="ruleCycle">T+1 · 次日 15:00–17:00</b><small>北京时间</small></div>
+        <div class="rule"><span>记账汇率</span><b id="ruleFx">1 USD = ¥6.70</b><small>按用量发生日单价</small></div>
+        <div class="rule"><span>结算币种</span><b>USDT</b><small>币安 UID / 欧易 UID / 钱包 BSC·TRON</small></div>
+        <div class="rule"><span>最低结算额</span><b>无</b><small>小额照发</small></div>
+      </div>
+      <div class="two-col">
+        <div class="card">
+          <div class="card-head"><h3>每日结算流程</h3></div>
+          <ol class="flow">
+            <li><b>00:00 用量冻结</b><span>按北京时间切日汇总各平台前一日有效用量与对应单价</span></li>
+            <li><b>上午 账单核对</b><span>比对账号归属、收款方式及多档位用量拆解</span></li>
+            <li><b>15:00–17:00 集中打款</b><span>按已确认的币安 UID、欧易 UID 或钱包地址打款</span></li>
+            <li><b>个人账单核验</b><span>逐笔查看用量、人民币单价与应结金额</span></li>
+          </ol>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>平台规则与风控（摘录）</h3></div>
+          <div id="ruleCards" class="rule-cards"></div>
+        </div>
+      </div>
+      <div class="alert">
+        <b>风险与口径说明</b>
+        <p>本页为公开行情基准与内测招募页，不构成投资建议，也不承诺任何收益。行情与库存数据来自公开源站（雪糕AI社区、BlueV），可能存在延迟或变动；不同平台报价口径不同（保量 / 不保量、T 档、结算周期），不能直接横向比较。跑付涉及账号共享与额度转售，可能违反上游服务条款并遭遇封号、调价或停摆；请只使用本人有权使用的账号，并自行评估风险。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section class="section alt" id="join">
+    <div class="wrap">
+      <div class="join-grid">
+        <div class="join-copy">
+          <div class="eyebrow">COHORT 01 · 首批 50 席</div>
+          <h2>成为首批体验官</h2>
+          <p class="sub">自助领号、账单中心与 T+1 结算将在上游直连就绪后开放。现在登记，按顺序通知；首批成员参与规则共定，并优先获得新平台上号名额。</p>
+          <ul class="ticks">
+            <li>你是撸毛党、AI 中转站主、代充站主，或手上有能跑出量的账号；</li>
+            <li>愿意按平台规则跑量（例如：Procvora 只跑 Gemini，tmdapi 只在红灯时上号）；</li>
+            <li>同意 T+1 对账与公开透明的价格口径。</li>
+          </ul>
+        </div>
+        <div class="join-actions">
+          <a class="btn primary lg block" id="mailMember" href="#">申请首批体验官（邮件）</a>
+          <a class="btn lg block" id="dmX" href="https://x.com/peter51888206" target="_blank" rel="noopener">X 私信 @peter51888206</a>
+          <div class="contact-box">
+            <div><span>邮箱</span><b>ceo@fastmesh.dev</b></div>
+            <div><span>X</span><b>@peter51888206</b></div>
+            <div><span>站点</span><b>run.fastmesh.dev</b></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap foot-row">
+    <div>
+      <div class="brand small"><span class="brand-mark">⚡</span><span class="brand-text"><b>FastMesh</b><small>算力社区</small></span></div>
+      <p>AI 算力行情与透明结算中心 · 内测第 1 天</p>
+    </div>
+    <div class="foot-links">
+      <a href="#market">今日行情</a><a href="#history">价格记录</a><a href="#tools">工具箱</a><a href="#partner">平台合作</a><a href="https://x.com/peter51888206" target="_blank" rel="noopener">𝕏</a>
+    </div>
+    <div class="foot-meta">
+      <p>行情来源：雪糕AI社区公开行情 · BlueV 跑付报价板</p>
+      <p>© 2026 FastMesh · 数据更新时间以页面为准</p>
+    </div>
+  </div>
+</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
