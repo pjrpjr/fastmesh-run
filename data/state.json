@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T11:26:44+08:00",
+ "generated_at": "2026-12-24T13:31:19+08:00",
  "day": "2026-12-24",
  "brand": {
   "name": "FastMesh 算力社区",
@@ -8,25 +8,25 @@
   "x": "https://x.com/peter51888206",
   "email": "ceo@fastmesh.dev"
  },
- "notice": "内测第 1 天 · G1 12-24 09:43 重开：1.6 元/刀、有量、随结不压一天（渠道 @ccpaofu）｜量序云结算上线 bluev.fun/paofu/settle：实时价 Ultra 1.6 / Pro 1.0，日消耗>1万上浮 0.1、>5万上浮 0.15，T+1 15:00–21:00 打款。报价不等于有量，先小量测试。",
+ "notice": "内测第 1 天 · 12-24 市况：G1 重开 1.6 元/刀有量，但多人反馈封号猛（有人一天封近 30 个号），只宜小号试；量序云结算上线 bluev.fun/paofu/settle，Ultra 1.6/Pro 1.0，日消>1万上浮0.1、>5万上浮0.15，T+1；Procvora 有用户反馈稳定但未打款，谨慎。",
  "sources": [
   {
    "id": "xuegao",
    "name": "雪糕AI社区公开行情",
    "url": "https://run.xuegaogx.cc/",
-   "fetched_at": "2026-12-24T11:26:44+08:00"
+   "fetched_at": "2026-12-24T13:31:19+08:00"
   },
   {
    "id": "bluev",
    "name": "BlueV 跑付报价板",
    "url": "https://bluev.fun/paofu",
-   "fetched_at": "2026-12-24T11:26:44+08:00"
+   "fetched_at": "2026-12-24T13:31:19+08:00"
   }
  ],
  "stats": {
   "platforms": 11,
   "open_platforms": 6,
-  "public_stock": 1247,
+  "public_stock": 1188,
   "source_volume_usd": "1,313,255.92",
   "source_members": 3172,
   "source_accounts": 9864,
@@ -37,7 +37,7 @@
     "signal": {
      "level": "green",
      "label": "爆量缺号",
-     "updatedAt": "2026-12-24T11:25:36.944038+08:00",
+     "updatedAt": "2026-12-24T13:30:27.328502+08:00",
      "stale": false
     }
    }
@@ -165,7 +165,7 @@
      "chg7": 0.0
     }
    ],
-   "stock": 189,
+   "stock": 184,
    "status": "open"
   },
   {
@@ -193,7 +193,7 @@
      "chg7": -11.11
     }
    ],
-   "stock": 539,
+   "stock": 530,
    "status": "open"
   },
   {
@@ -266,7 +266,7 @@
      "chg7": -9.09
     }
    ],
-   "stock": 159,
+   "stock": 148,
    "status": "open"
   },
   {
@@ -339,7 +339,7 @@
      "chg7": 0.0
     }
    ],
-   "stock": 154,
+   "stock": 144,
    "status": "open"
   },
   {
@@ -440,7 +440,7 @@
      "chg7": 0.0
     }
    ],
-   "stock": 68,
+   "stock": 56,
    "status": "open"
   },
   {
@@ -485,7 +485,7 @@
      "chg7": 0.0
     }
    ],
-   "stock": 138,
+   "stock": 126,
    "status": "open"
   }
  ],
