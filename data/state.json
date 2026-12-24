@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T07:32:33+08:00",
+ "generated_at": "2026-12-24T08:42:52+08:00",
  "day": "2026-12-24",
  "brand": {
   "name": "FastMesh 算力社区",
@@ -14,19 +14,19 @@
    "id": "xuegao",
    "name": "雪糕AI社区公开行情",
    "url": "https://run.xuegaogx.cc/",
-   "fetched_at": "2026-12-24T07:32:33+08:00"
+   "fetched_at": "2026-12-24T08:42:52+08:00"
   },
   {
    "id": "bluev",
    "name": "BlueV 跑付报价板",
    "url": "https://bluev.fun/paofu",
-   "fetched_at": "2026-12-24T07:32:33+08:00"
+   "fetched_at": "2026-12-24T08:42:52+08:00"
   }
  ],
  "stats": {
   "platforms": 11,
   "open_platforms": 6,
-  "public_stock": 1306,
+  "public_stock": 1293,
   "source_volume_usd": "1,313,255.92",
   "source_members": 3172,
   "source_accounts": 9864,
@@ -37,7 +37,7 @@
     "signal": {
      "level": "red",
      "label": "稳定有量",
-     "updatedAt": "2026-12-24T07:31:28.973860+08:00",
+     "updatedAt": "2026-12-24T08:41:57.179823+08:00",
      "stale": false
     }
    }
@@ -165,7 +165,7 @@
      "chg7": 0.0
     }
    ],
-   "stock": 196,
+   "stock": 195,
    "status": "open"
   },
   {
@@ -193,7 +193,7 @@
      "chg7": -11.11
     }
    ],
-   "stock": 545,
+   "stock": 544,
    "status": "open"
   },
   {
@@ -266,7 +266,7 @@
      "chg7": -9.09
     }
    ],
-   "stock": 180,
+   "stock": 175,
    "status": "open"
   },
   {
@@ -440,7 +440,7 @@
      "chg7": 0.0
     }
    ],
-   "stock": 76,
+   "stock": 73,
    "status": "open"
   },
   {
@@ -485,7 +485,7 @@
      "chg7": 0.0
     }
    ],
-   "stock": 151,
+   "stock": 148,
    "status": "open"
   }
  ],
