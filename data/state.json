@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T09:41:26+08:00",
+ "generated_at": "2026-12-24T09:55:51+08:00",
  "day": "2026-12-24",
  "brand": {
   "name": "FastMesh 算力社区",
@@ -8,25 +8,25 @@
   "x": "https://x.com/peter51888206",
   "email": "ceo@fastmesh.dev"
  },
- "notice": "内测第 1 天 · 早盘提醒：社群 12-24 早反馈量序云 / G1 等多个台子量少、封号多，报价不等于有量，上号前先小量测试。本站公开行情基准；量序云（AGY）下级成员账号可人工发放（首批 20 席，视实时量安排）。",
+ "notice": "内测第 1 天 · 12-24 09:43 起 G1 重新开户，1.6 元/刀，目前看是有量的（来自 G1 渠道 @ccpaofu）；量序云总量约 245 RPM 仍偏紧。本站公开行情基准；首批成员可登记，按实时量安排 G1 / 量序云名额。",
  "sources": [
   {
    "id": "xuegao",
    "name": "雪糕AI社区公开行情",
    "url": "https://run.xuegaogx.cc/",
-   "fetched_at": "2026-12-24T09:41:26+08:00"
+   "fetched_at": "2026-12-24T09:55:51+08:00"
   },
   {
    "id": "bluev",
    "name": "BlueV 跑付报价板",
    "url": "https://bluev.fun/paofu",
-   "fetched_at": "2026-12-24T09:41:26+08:00"
+   "fetched_at": "2026-12-24T09:55:51+08:00"
   }
  ],
  "stats": {
   "platforms": 11,
   "open_platforms": 6,
-  "public_stock": 1284,
+  "public_stock": 1282,
   "source_volume_usd": "1,313,255.92",
   "source_members": 3172,
   "source_accounts": 9864,
@@ -35,9 +35,9 @@
    "tmdapi": {
     "id": "tmdapi",
     "signal": {
-     "level": "red",
-     "label": "稳定有量",
-     "updatedAt": "2026-12-24T09:40:14.835256+08:00",
+     "level": "yellow",
+     "label": "谨慎观望",
+     "updatedAt": "2026-12-24T09:55:20.720400+08:00",
      "stale": false
     }
    }
@@ -266,7 +266,7 @@
      "chg7": -9.09
     }
    ],
-   "stock": 170,
+   "stock": 169,
    "status": "open"
   },
   {
@@ -485,7 +485,7 @@
      "chg7": 0.0
     }
    ],
-   "stock": 145,
+   "stock": 144,
    "status": "open"
   }
  ],
